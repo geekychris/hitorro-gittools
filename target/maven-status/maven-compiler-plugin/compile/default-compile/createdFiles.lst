@@ -4,8 +4,8 @@ com/hitorro/gittools/pr/BranchCreator.class
 com/hitorro/gittools/scanner/RepositoryScanner$1.class
 com/hitorro/gittools/pr/PullRequestCreator.class
 com/hitorro/gittools/commits/CommitRange.class
-com/hitorro/gittools/model/RepositoryMetadata.class
 com/hitorro/gittools/scanner/ScanConfig.class
+com/hitorro/gittools/model/RepositoryMetadata.class
 com/hitorro/gittools/pr/GitHubApiClient.class
 com/hitorro/gittools/tagger/RepositoryTagger$1.class
 com/hitorro/gittools/model/GitTag.class

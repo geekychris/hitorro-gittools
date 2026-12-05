@@ -1,3 +1,5 @@
+com/hitorro/gittools/pr/GitHubApiClientBodyTest.class
 com/hitorro/gittools/scanner/RepositoryScannerTest.class
-com/hitorro/gittools/tagger/RepositoryTaggerTest.class
 com/hitorro/gittools/git/GitServiceTest.class
+com/hitorro/gittools/Jackson3FormatCompatibilityTest.class
+com/hitorro/gittools/tagger/RepositoryTaggerTest.class
